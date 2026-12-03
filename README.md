@@ -41,3 +41,5 @@ A seed trial can run for days after the operator closes the dashboard. This inst
 ## Engineering enquiries
 
 Enquiries about embedded instrumentation, electronics R&D and connected laboratory equipment are welcome.
+
+[Contact Mohammad Moshref on LinkedIn](https://www.linkedin.com/in/mohammad-moshref-a86b62247/) for project discussions or engineering consultations.
